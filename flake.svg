@@ -1,7 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" style="background-color:lightgray" >
     <defs>
+        <!-- ========================================
+             SNOWFLAKE DEFINITIONS - EDIT THESE!
+             ========================================
+             Each hex1-hex8 below is a different snowflake design.
+             Edit the "points" attribute to change the shape.
+             To view a different snowflake in this preview:
+             1. Find the hex# you want to preview (e.g., hex3)
+             2. Change line ~70 from: <use href="#hex1" ...
+             3. To: <use href="#hex3" ...
+             4. The preview will update to show that snowflake
+             
+             When done editing, copy the entire <polyline> element
+             (including all animations) and paste it into flakes.svg
+             in the matching location (look for the hex# comment).
+             ======================================== -->
+        
         <!-- Snowflake 1 - Wide with thin branches -->
-        <polyline id="hex1" points="0 0, 50 15, 48 18, 52 35, 50 38, 54 55, 52 58, 56 75, 54 78, 58 92, 40 88, 28 70, 18 50, 10 28, 0 0" >
+        <polyline id="hex1" points="0 0, 25 15, 48 88, 2 35, 50 38, 54 55, 52 58, 56 75, 54 78, 58 92, 40 88, 28 70, 18 50, 10 28, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
@@ -49,7 +65,7 @@
         </polyline>
         
         <g id="single">
-            <use href="#hex8" transform="translate(100,100) scale(0.7)" />
+            <use href="#hex1" transform="translate(100,100) scale(0.7)" />
         </g>
         <g id="third">
             <use href="#single" />
@@ -80,5 +96,6 @@
             fill: red;
         }
     </style>
+    <!-- Change #hex1 to #hex2, #hex3, etc. to preview different snowflakes -->
     <use href="#flake"  />                        
 </svg>
