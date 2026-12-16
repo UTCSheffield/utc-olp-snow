@@ -30,27 +30,27 @@ single-snowflake example.
 
 ### Edit a snowflake
 
-[flake.svg](flake.svg) contains eight snowflake definitions, named `hex1`
-through `hex8`. Each definition is a `<polyline>` with a `points` attribute.
+[flake.svg](flake.svg) contains eight snowflake edge definitions, named `edge1`
+through `edge8`. Each definition is a `<polyline>` with a `points` attribute.
 Changing the coordinate pairs changes the shape.
 
 To preview a design:
 
 1. Open [flake.svg](flake.svg).
-2. Find the `hex1` to `hex8` group you want to view.
-3. Change the `<use>` element in the `single` group to use that hex definition.
+2. Find the `edge1` to `edge8` group you want to view.
+3. Change the `<use>` element in the `scaled` group to use that edge definition.
 4. Open [flake.svg](flake.svg) in a browser or SVG preview.
 
 To use an edited design on the page:
 
 1. Copy the complete `<polyline>` from [flake.svg](flake.svg), including its
    `<animate>` elements.
-2. In [flakes.svg](flakes.svg), find the matching `<!-- HEX# -->` comment.
-3. Replace the existing `hex#` polyline while keeping its `id` unchanged.
+2. In [flakes.svg](flakes.svg), find the matching `<!-- EDGE# -->` comment.
+3. Replace the existing `edge#` polyline while keeping its `id` unchanged.
 4. Preview [index.html](index.html) again.
 
-For example, editing `hex3` in [flake.svg](flake.svg) means replacing the
-`hex3` definition in [flakes.svg](flakes.svg).
+For example, editing `edge3` in [flake.svg](flake.svg) means replacing the
+`edge3` definition in [flakes.svg](flakes.svg).
 
 ## Preview locally
 

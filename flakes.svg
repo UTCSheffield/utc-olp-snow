@@ -6,65 +6,65 @@
              COPY THE POLYLINES FROM flake.svg HERE
              When you edit a snowflake in flake.svg:
              1. Copy the entire <polyline> element (including animations)
-             2. Find the matching hex# comment below
+             2. Find the matching edge# comment below
              3. Replace the old <polyline> with your new one
              4. The falling snowflakes will update automatically!
              
-             IMPORTANT: Keep the id="hex#" the same!
+             IMPORTANT: Keep the id="edge#" the same!
              ======================================== -->
         
-        <!-- HEX1: Copy from flake.svg hex1 definition -->
+        <!-- EDGE1: Copy from flake.svg edge1 definition -->
         <!-- Snowflake 1 - Wide with thin branches -->
-               <polyline id="hex1" points="0 100, 25 15, 48 88, 2 50, 50 8, 54 55, 52 58, 86 75, 54 78, 58 92, 40 88, 28 70, 18 50, 10 28, 0 0" >
+               <polyline id="edge1" points="0 100, 25 15, 48 88, 2 50, 50 8, 54 55, 52 58, 86 75, 54 78, 58 92, 40 88, 28 70, 18 50, 10 28, 0 0" >
      <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX2: Copy from flake.svg hex2 definition -->
+        <!-- EDGE2: Copy from flake.svg edge2 definition -->
         <!-- Snowflake 2 - Fat middle tapering -->
-        <polyline id="hex2" points="0 0, 25 15, 40 25, 50 35, 55 48, 52 62, 45 75, 35 82, 22 78, 12 60, 6 38, 3 18, 0 0" >
+        <polyline id="edge2" points="0 0, 25 15, 40 25, 50 35, 55 48, 52 62, 45 75, 35 82, 22 78, 12 60, 6 38, 3 18, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX3: Copy from flake.svg hex3 definition -->
+        <!-- EDGE3: Copy from flake.svg edge3 definition -->
         <!-- Snowflake 3 - Sectored with deep indentations -->
-        <polyline id="hex3" points="0 0, 28 10, 18 12, 42 18, 28 22, 58 30, 40 35, 72 44, 52 48, 88 60, 60 65, 80 75, 45 70, 30 55, 18 35, 10 18, 4 8, 0 0" >
+        <polyline id="edge3" points="0 0, 28 10, 18 12, 42 18, 28 22, 58 30, 40 35, 72 44, 52 48, 88 60, 60 65, 80 75, 45 70, 30 55, 18 35, 10 18, 4 8, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX4: Copy from flake.svg hex4 definition -->
+        <!-- EDGE4: Copy from flake.svg edge4 definition -->
         <!-- Snowflake 4 - Bold Hexagon -->
-        <polyline id="hex4" points="0 0, 45 20, 45 60, 30 80, 10 70, 0 0" >
+        <polyline id="edge4" points="0 0, 45 20, 45 60, 30 80, 10 70, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX5: Copy from flake.svg hex5 definition -->
+        <!-- EDGE5: Copy from flake.svg edge5 definition -->
         <!-- Snowflake 5 - Massive wide with thin reach -->
-        <polyline id="hex5" points="0 0, 65 10, 63 12, 68 28, 66 30, 70 48, 68 50, 73 68, 71 70, 75 88, 55 85, 38 68, 24 48, 12 26, 0 0" >
+        <polyline id="edge5" points="0 0, 65 10, 63 12, 68 28, 66 30, 70 48, 68 50, 73 68, 71 70, 75 88, 55 85, 38 68, 24 48, 12 26, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX6: Copy from flake.svg hex6 definition -->
+        <!-- EDGE6: Copy from flake.svg edge6 definition -->
         <!-- Snowflake 6 - Bulky middle -->
-        <polyline id="hex6" points="0 0, 30 18, 48 28, 58 38, 62 52, 58 68, 48 78, 32 82, 18 75, 8 55, 4 32, 0 0" >
+        <polyline id="edge6" points="0 0, 30 18, 48 28, 58 38, 62 52, 58 68, 48 78, 32 82, 18 75, 8 55, 4 32, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX7: Copy from flake.svg hex7 definition -->
+        <!-- EDGE7: Copy from flake.svg edge7 definition -->
         <!-- Snowflake 7 - Thick Bold Wedge -->
-        <polyline id="hex7" points="0 0, 55 25, 55 55, 40 75, 20 65, 0 0" >
+        <polyline id="edge7" points="0 0, 55 25, 55 55, 40 75, 20 65, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- HEX8: Copy from flake.svg hex8 definition -->
+        <!-- EDGE8: Copy from flake.svg edge8 definition -->
         <!-- Snowflake 8 - Thick middle taper -->
-        <polyline id="hex8" points="0 0, 28 12, 45 22, 56 32, 62 45, 64 58, 60 72, 52 82, 38 86, 26 80, 16 65, 10 48, 6 28, 2 12, 0 0" >
+        <polyline id="edge8" points="0 0, 28 12, 45 22, 56 32, 62 45, 64 58, 60 72, 52 82, 38 86, 26 80, 16 65, 10 48, 6 28, 2 12, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
@@ -74,29 +74,29 @@
              ======================================== -->
 
         <!-- Single and third groups for each snowflake type -->
-        <g id="single1"><use href="#hex1" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third1"><use href="#single1" /><use href="#single1" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled1"><use href="#edge1" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third1"><use href="#scaled1" /><use href="#scaled1" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single2"><use href="#hex2" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third2"><use href="#single2" /><use href="#single2" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled2"><use href="#edge2" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third2"><use href="#scaled2" /><use href="#scaled2" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single3"><use href="#hex3" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third3"><use href="#single3" /><use href="#single3" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled3"><use href="#edge3" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third3"><use href="#scaled3" /><use href="#scaled3" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single4"><use href="#hex4" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third4"><use href="#single4" /><use href="#single4" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled4"><use href="#edge4" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third4"><use href="#scaled4" /><use href="#scaled4" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single5"><use href="#hex5" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third5"><use href="#single5" /><use href="#single5" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled5"><use href="#edge5" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third5"><use href="#scaled5" /><use href="#scaled5" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single6"><use href="#hex6" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third6"><use href="#single6" /><use href="#single6" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled6"><use href="#edge6" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third6"><use href="#scaled6" /><use href="#scaled6" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single7"><use href="#hex7" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third7"><use href="#single7" /><use href="#single7" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled7"><use href="#edge7" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third7"><use href="#scaled7" /><use href="#scaled7" transform="matrix(-1,0,0,1,200,0)" /></g>
         
-        <g id="single8"><use href="#hex8" transform="translate(100,100) scale(0.7)" /></g>
-        <g id="third8"><use href="#single8" /><use href="#single8" transform="matrix(-1,0,0,1,200,0)" /></g>
+        <g id="scaled8"><use href="#edge8" transform="translate(100,100) scale(0.7)" /></g>
+        <g id="third8"><use href="#scaled8" /><use href="#scaled8" transform="matrix(-1,0,0,1,200,0)" /></g>
 
         <!-- Complete rotating snowflakes (these animate and fall!) -->
         <g id="flake1">
