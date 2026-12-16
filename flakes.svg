@@ -69,6 +69,10 @@
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
 
+        <!-- ========================================
+             SNOWFLAKE ASSEMBLY - DO NOT EDIT BELOW!
+             ======================================== -->
+
         <!-- Single and third groups for each snowflake type -->
         <g id="single1"><use href="#hex1" transform="translate(100,100) scale(0.7)" /></g>
         <g id="third1"><use href="#single1" /><use href="#single1" transform="matrix(-1,0,0,1,200,0)" /></g>

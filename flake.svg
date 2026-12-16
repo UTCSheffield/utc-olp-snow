@@ -23,7 +23,7 @@
         </polyline>
         
         <!-- Snowflake 2 - Fat middle tapering -->
-        <polyline id="hex2" points="0 0, 25 15, 40 25, 50 35, 55 48, 52 62, 45 75, 35 82, 22 78, 12 60, 6 38, 3 18, 0 0" >
+        <polyline id="hex2" points="0 0, 150 150, 40 25, 50 55, 35 20, 52 62, 45 75, 35 82, 22 78, 12 60, 6 38, 3 18, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
@@ -58,14 +58,18 @@
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
-        <!-- Snowflake 8 - Thick middle taper -->
-        <polyline id="hex8" points="0 0, 28 12, 45 22, 56 32, 62 45, 64 58, 60 72, 52 82, 38 86, 26 80, 16 65, 10 48, 6 28, 2 12, 0 0" >
+        <!-- Snowflake 8 - Everything evolves into a crab eventually -->
+        <polyline id="hex8" points="0 20, 80 12, 45 22, 70 40 , 45 56, 32 62, 45 70, 64 58, 60 72, 52 82, 38 86, 26 80, 16 65, 10 48, 6 28, 2 12, 0 0" >
             <animate attributeName="stroke-width" values="0;5;0" dur="10s" repeatCount="indefinite" />
             <animate attributeName="fill-opacity" values="0.8;0.9;0.8" dur="7s" repeatCount="indefinite" />
         </polyline>
         
+        
+        <!-- ========================================
+             SNOWFLAKE ASSEMBLY - DO NOT EDIT / COPY BELOW!
+             ======================================== -->
         <g id="single">
-            <use href="#hex1" transform="translate(100,100) scale(0.7)" />
+            <use href="#hex8" transform="translate(100,100) scale(0.7)" />
         </g>
         <g id="third">
             <use href="#single" />

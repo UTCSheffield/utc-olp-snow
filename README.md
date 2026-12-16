@@ -1,102 +1,89 @@
-# ❄️ UTC OLP Snow
+# UTC OLP Snow
 
-A festive animated snowflake website perfect for the holiday season! This project features a custom snowflake design that fills the background with beautiful falling snow.
+A template for creating an animated snowflake website for UTC Sheffield students.
+It uses plain HTML, CSS, JavaScript, and SVG, so a project made from this template
+does not need a build step.
 
-## Quick Start Guide: Fork, Customize & Deploy 🚀
+## Create a new project
 
-### Step 1: Fork the Repository
-1. Click the **Fork** button in the top-right corner of this repository
-2. Choose your account to fork it to
-3. GitHub will create a copy under `your-username/utc-olp-snow`
+1. On GitHub, select **Use this template**.
+2. Choose **Create a new repository**.
+3. Enter a repository name and choose **Public** or **Private**.
+4. Select **Create repository**.
 
-### Step 2: Customize the Snowflake
+Do not use **Fork** when creating a workshop project; a template repository gives
+you a fresh project with a clean Git history.
 
-#### Design Your Snowflake in `flake.svg`
-1. Open [`flake.svg`](/workspaces/utc-olp-snow/flake.svg) in your forked repo
-2. You'll find 8 different snowflake designs: `hex1`, `hex2`, `hex3`... `hex8`
-3. Each one is a `<polyline>` element with a `points` attribute containing coordinates
-4. **To edit a snowflake:**
-   - Find the design you want (or create a new one by editing the points)
-   - Look for the description above it (e.g., "Snowflake 1 - Wide with thin branches")
-   - Change the `points` attribute - each number pair is an X,Y coordinate
-   - The preview will update automatically to show your changes
+## Customize the site
 
-#### Preview Different Snowflakes
-1. At the bottom of `flake.svg`, find the line: `<use href="#flake" />`
-2. To view different snowflakes while designing:
-   - Edit the `single` group definition (around line 60)
-   - Change `<use href="#hex1"` to `<use href="#hex3"` (or any hex# you want to preview)
-   - Save and the preview will show that snowflake design
+The page is defined by [index.html](index.html). The useful starting points are:
 
-#### Sync Your Changes to `flakes.svg`
-Once you're happy with your design:
-1. Copy the entire `<polyline>` element from `flake.svg` (including the `<animate>` tags inside)
-2. Open [`flakes.svg`](/workspaces/utc-olp-snow/flakes.svg)
-3. Find the matching `HEX#` comment in the `<defs>` section
-4. Replace the old `<polyline>` with your new one
-5. **Important:** Keep the `id="hex#"` the same!
-6. The falling snowflakes will update automatically ✨
+- Change the heading text in [index.html](index.html).
+- Add styles from [style.css](style.css) with a `<link>` element in `index.html`.
+- Add browser-side behaviour from [script.js](script.js) with a `<script>` element
+  in `index.html`.
+- Design or preview individual snowflakes in [flake.svg](flake.svg).
+- Change the falling background in [flakes.svg](flakes.svg).
 
-**Example workflow:**
-- Edit `hex2` in `flake.svg` → save
-- Copy the new `hex2` polyline
-- Find `<!-- HEX2: Copy from flake.svg hex2 definition -->` in `flakes.svg`
-- Paste the new polyline there
-- Push to GitHub and your site updates!
+The repository also contains [snow.svg](snow.svg), which is an experimental
+single-snowflake example.
 
-#### Customize Other Elements
-- **Message**: Edit the `<h1>` text in [`index.html`](/workspaces/utc-olp-snow/index.html)
-- **Colors**: Modify the CSS in [`style.css`](/workspaces/utc-olp-snow/style.css)
-- **Interactivity**: Add JavaScript features in [`script.js`](/workspaces/utc-olp-snow/script.js)
+### Edit a snowflake
 
-### Step 3: Deploy with GitHub Pages
-1. Go to your forked repository's **Settings** tab
-2. Scroll down to **Pages** (or click the **Pages** menu on the left)
-3. Under "Build and deployment":
-   - Select **Source**: `Deploy from a branch`
-   - Select **Branch**: `main` (or your default branch)
-   - Select **Folder**: `/ (root)`
-4. Click **Save**
-5. GitHub will automatically deploy your site in a few minutes
-6. Your site will be live at: `https://your-username.github.io/utc-olp-snow/`
+[flake.svg](flake.svg) contains eight snowflake definitions, named `hex1`
+through `hex8`. Each definition is a `<polyline>` with a `points` attribute.
+Changing the coordinate pairs changes the shape.
 
-## Project Files
+To preview a design:
 
-- **`index.html`** - Main page with the snowflake display and custom message
-- **`style.css`** - Styling and animation effects
-- **`script.js`** - Interactive features
-- **`flake.svg`** - **[Design file]** Individual snowflake definitions (hex1-hex8)
-- **`flakes.svg`** - **[Background file]** Falling snowflakes that use hex definitions
+1. Open [flake.svg](flake.svg).
+2. Find the `hex1` to `hex8` group you want to view.
+3. Change the `<use>` element in the `single` group to use that hex definition.
+4. Open [flake.svg](flake.svg) in a browser or SVG preview.
 
-## Customization Tips 💡
+To use an edited design on the page:
 
-### SVG Editing
-- Open `.svg` files in any text editor
-- For visual editing, use online tools like [SVG-Edit](https://svgedit.netlify.app/)
-- Each snowflake is defined by coordinates in the `points` attribute
+1. Copy the complete `<polyline>` from [flake.svg](flake.svg), including its
+   `<animate>` elements.
+2. In [flakes.svg](flakes.svg), find the matching `<!-- HEX# -->` comment.
+3. Replace the existing `hex#` polyline while keeping its `id` unchanged.
+4. Preview [index.html](index.html) again.
 
-### Understanding the Coordinates
-- Format: `x1 y1, x2 y2, x3 y3, ...`
-- Each pair represents a point on the snowflake
-- Points are connected by lines to form the shape
-- Example: `0 0, 25 15, 48 88` starts at origin, goes to (25,15), then (48,88)
+For example, editing `hex3` in [flake.svg](flake.svg) means replacing the
+`hex3` definition in [flakes.svg](flakes.svg).
 
-### SVG Colors & Animations
-Snowflakes use:
-- `fill: #FFFFFF` - White color
-- `stroke: white` - White outline
-- `<animate>` tags for pulsing/fading effects
+## Preview locally
 
-### Performance Tips
-- Keep SVG files relatively simple for smooth animations
-- Avoid too many points per snowflake
-- The animation durations are set to vary (3-4.5 seconds fall time)
+No installation or build is required. Open [index.html](index.html) directly in
+a browser, or start a local HTTP server:
 
-### Testing Locally
-1. Open `index.html` in your browser to preview changes instantly
-2. No build step needed - pure SVG and HTML
-3. Changes save immediately
+```bash
+python3 -m http.server 8000
+```
 
-## Share Your Creation! ✨
+Then visit `http://localhost:8000`.
 
-Once deployed, share your unique snowflake site with friends and family! You can customize it for any occasion—just change the message and snowflake designs.
+## Deploy with GitHub Pages
+
+After pushing the project to GitHub:
+
+1. Open the repository's **Settings**.
+2. Select **Pages** under **Code and automation**.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Select the `main` branch and `/ (root)`, then save.
+
+GitHub Pages may take a few minutes to publish the site. The repository URL will
+normally be:
+
+```text
+https://<your-github-username>.github.io/<repository-name>/
+```
+
+## Project files
+
+- [index.html](index.html) - page structure and heading
+- [style.css](style.css) - starter styles
+- [script.js](script.js) - starter JavaScript
+- [flake.svg](flake.svg) - editable snowflake designs
+- [flakes.svg](flakes.svg) - animated falling-snow background
+- [snow.svg](snow.svg) - experimental snowflake example
